@@ -1,0 +1,19 @@
+# Dữ liệu tải tự động
+data/
+
+# Kết quả huấn luyện
+outputs/checkpoints/*.pt
+outputs/figures/*.png
+outputs/figures/*.mp4
+outputs/logs/*.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
